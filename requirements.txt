@@ -1,0 +1,16 @@
+langchain_openai
+langchain-ollama
+langchain_core
+python-dotenv
+streamlit
+langchain_community
+langserve
+fastapi
+uvicorn
+sse_starlette
+bs4
+chromadb
+faiss-cpu
+pypdf
+arxiv
+wikipedia

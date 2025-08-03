@@ -1,0 +1,5 @@
+OPENAI_API_KEY = ""
+LANGCHAIN_API_KEY = ""
+LANGCHAIN_PROJECT = "Tutorial1"
+GROQ_API_KEY = ""
+Hugging_face_API=""
